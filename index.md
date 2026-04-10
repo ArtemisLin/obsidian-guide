@@ -1,5 +1,3 @@
-# Obsidian + AI Code 个人知识库搭建指南
-
 ## 写在前面（给AI的说明）
 
 你正在帮助一个从未使用过 Obsidian 和 VS Code 的用户，从零搭建一套 AI 驱动的个人知识库。
